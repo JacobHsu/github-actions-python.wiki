@@ -2,3 +2,6 @@
 
 [5381 合正](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5381)  
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
+
+股利 6
+[1256 鮮活果汁-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1256)  
