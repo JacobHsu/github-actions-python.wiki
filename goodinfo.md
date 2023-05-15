@@ -1,5 +1,6 @@
 ## 無股利
 
+[3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)  
 [5381 合正](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5381)  
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
 
@@ -10,4 +11,4 @@
 [1795 美時](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1795)
 
 ### 股利 6
-[1256 鮮活果汁-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1256)  
+[1256 鮮活果汁-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1256)
