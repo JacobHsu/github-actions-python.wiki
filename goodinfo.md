@@ -2,6 +2,7 @@
 
 [3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)  
 [3522 御頂](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3522)  
+[5364 力麗店](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5364)  
 [5381 合正](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5381)  
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
 
