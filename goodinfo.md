@@ -2,9 +2,9 @@
 
 [1340 勝悅-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1340)  
 [1742 台蠟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1742)  
-[2434 統懋](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2434)
-[3202 樺晟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3202)
-[3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)  
+[2434 統懋](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2434)  
+[3202 樺晟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3202)  
+[3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)   
 [3522 御頂](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3522)  
 [5364 力麗店](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5364)  
 [5381 合正](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5381)  
