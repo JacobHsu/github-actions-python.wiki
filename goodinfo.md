@@ -5,13 +5,17 @@
 [2434 統懋](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2434)  
 [3202 樺晟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3202)  
 [3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)   
+[3287 廣寰科](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3287)  
 [3522 御頂](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3522)  
+[5348 系通](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5348)  
 [5364 力麗店](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5364)  
 [5381 合正](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5381)  
 [5484 慧友](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5484)  
+[6618 永虹先進](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6618)  
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
 
 ### 股利 1
+[6705 振躍精密](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6705)  
 [9944 新麗](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=9944)
 
 ### 股利 3
