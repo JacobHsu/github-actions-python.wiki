@@ -14,8 +14,12 @@
 [6618 永虹先進](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6618)  
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
 
-### 股利 1
+## stock-health-check  
+
 [6705 振躍精密](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6705)  
+
+### 股利 1
+
 [9944 新麗](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=9944)
 
 ### 股利 3
