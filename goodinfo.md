@@ -6,7 +6,7 @@
 [3202 樺晟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3202)  
 [3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)   
 [3287 廣寰科](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3287)  
-[4903 聯光通](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4903)
+[4903 聯光通](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=4903)  
 [3522 御頂](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3522)  
 [5348 系通](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5348)  
 [5364 力麗店](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5364)  
