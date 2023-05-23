@@ -2,6 +2,7 @@
 
 [1340 勝悅-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1340)  
 [1742 台蠟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1742)  
+[2007 燁興](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2007)  
 [2434 統懋](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=2434)  
 [3202 樺晟](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3202)  
 [3229 晟鈦](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3229)   
