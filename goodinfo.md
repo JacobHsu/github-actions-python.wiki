@@ -21,6 +21,7 @@
 [6705 振躍精密](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6705)  
 
 ### 股利 1
+[3706 神達](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=3706)  
 **[5443 均豪](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5443)**    
 [9944 新麗](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=9944)  
 
