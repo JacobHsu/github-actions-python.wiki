@@ -15,6 +15,7 @@
 [5484 慧友](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=5484)  
 [6228 全譜](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6228)  
 [6618 永虹先進](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6618)  
+[6625 必應](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6625)  
 [6668 中揚光](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6668)    
 [6794 向榮生技](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6794)
 
@@ -32,4 +33,4 @@
 [1795 美時](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1795)
 
 ### 股利 6
-[1256 鮮活果汁-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1256)
+[1256 鮮活果汁-KY](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=1256)[6625 必應](https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6625)
